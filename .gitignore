@@ -1,0 +1,36 @@
+# --- Dossiers Temporaires & Générés (A NE PAS ENVOYER) ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# --- Dossiers de Build & Packaging ---
+# On ignore le dossier Build car il contient souvent des résultats de packaging
+# SAUF s'il contient des fichiers nécessaires pour Android/iOS (keystores, etc.)
+Build/
+
+# --- Fichiers IDE (Visual Studio / Rider / VSCode) ---
+.vscode/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.xcodeproj
+*.xcworkspace
+
+# --- Fichiers Système inutiles ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Plugins (Optionnel) ---
+# Si vous installez des plugins depuis le Marketplace directement dans le projet,
+# il vaut mieux ne pas les versionner (ils sont lourds).
+# Décommentez la ligne ci-dessous si nécessaire :
+# Plugins/
+
+# --- Dossiers Développeurs ---
+# Contient souvent des tests personnels (Content/Developers/zeryk...)
+# Généralement on ne les partage pas, mais c'est à vous de voir.
+Content/Developers/
